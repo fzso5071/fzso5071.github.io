@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>个人主页</title>
+<style>
+  /* 页面整体背景：淡紫色 */
+  html,body{
+    height:100%;
+    margin:0;
+    background:#f3e8ff;      /* 淡紫 */
+    font-family:system-ui,"微软雅黑",sans-serif;
+    color:#222;
+  }
+  /* 内容容器：白色背景 + 阴影 + 圆角 */
+  .wrapper{
+    max-width:720px;
+    margin:2rem auto;
+    padding:2rem;
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+  }
+  h1{font-size:2rem;margin-bottom:.5rem;}
+  h2{font-size:1.5rem;margin-top:1.5rem;margin-bottom:.5rem;padding-bottom:.3rem;border-bottom:1px solid #eee;}
+  p{line-height:1.6;margin-bottom:1rem;}
+  a{color:#2563eb;text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  nav{text-align:center;margin:1.5rem 0;}
+  nav a{margin:0 .8rem;}
+  footer{text-align:center;margin-top:2rem;font-size:.9rem;color:#666;}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <header>
+    <h1>伍零柒壹</h1>
+    <p>音游爱好者</p>
+  </header>
+
+  <nav>
+    <a href="#about">关于我</a>
+    <a href="#projects">谱面</a>
+    <a href="#link">外链</a>
+  </nav>
+
+  <section id="about">
+    <h2>关于我</h2>
+    <p>我是伍零柒壹，一名音游爱好者。现在是BerryMelody官方谱师，Phigros自制谱师。</p>
+  </section>
+
+  <section id="projects">
+    <h2>谱面</h2>
+	<h4>仅展示最新三张谱面</h4>
+    <div class="project">
+      <h3>The Last Page</h3>
+      <p>难度：IN16.4。该谱面为IPL S2淘汰赛供谱之一，济南双指，你打的过吗？</p>
+      <a href="https://www.bilibili.com/video/BV1DvgF6yE1n/" target="_blank">查看视频</a>
+    </div>
+    <div class="project">
+      <h3>Amphisbaena</h3>
+      <p>难度：ST17.5。该谱面为IPL S2赛事决赛最终供谱，谱面由000_dl完成，我仅补充部分表演。</p>
+      <a href="https://www.bilibili.com/video/BV1fQgE61EXs/" target="_blank">查看视频</a>
+    </div>
+    <div class="project">
+      <h3>Forsaken Tale</h3>
+      <p>难度：AT17.5。该谱面为1stBSKR决赛供谱之一。</p>
+      <a href="https://www.bilibili.com/video/BV1pPuy6DEN2/" target="_blank">查看视频</a>
+    </div>
+    <!-- 需要更多项目直接复制上面的div -->
+	
+	<h2>获取谱面请加入我的QQ群：<a href="https://qm.qq.com/q/B2w6koepkO" target="_blank">点这里</a>，或者输入群号1001279670。</h2>
+  </section>
+
+  <section id="link">
+    <h2>联系我</h2>
+    <p>邮箱：<a href="mailto:1412422438@qq.com">1412422438@qq.com</a></p>
+    <p>GitHub：<a href="https://github.com/fzso5071" target="_blank">github.com/fzso5071</a></p>
+    <p>QQ：1412422438</p>
+  </section>
+
+  <footer>© 2026 伍零柒壹</footer>
+</div>
+</body>
+</html>
